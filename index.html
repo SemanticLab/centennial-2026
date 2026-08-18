@@ -61,6 +61,9 @@ h1,h2,h3{margin:0}
    second one, where it read as punctuation attached to "the centennial" */
 .mast .cross{font-size:19px;line-height:1;color:var(--ink-3);margin:7px 0 5px}
 .mast .sub{font-family:var(--serif);font-size:23px;color:var(--ink-2)}
+.mast .about{margin-top:12px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+             font-weight:600;color:var(--ink-3);text-decoration:none;border-bottom:1px solid var(--rule)}
+.mast .about:hover{color:var(--ink);border-bottom-color:var(--ink-3)}
 
 /* heroes */
 .heroes{display:grid;grid-template-columns:1fr;gap:26px;margin-top:40px;align-items:start}
@@ -451,6 +454,9 @@ a.recmain:hover .rt,a.recmain:hover .t{text-decoration:underline;text-underline-
 footer.meth{margin-top:88px;padding-top:26px;border-top:1px solid var(--rule);
             font-size:12px;line-height:1.6;color:var(--ink-3)}
 footer.meth b{color:var(--ink-2)}
+.semlab{margin-bottom:26px;font-size:12px;color:var(--ink-3)}
+.semlab a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--rule)}
+.semlab a:hover{color:var(--ink);border-bottom-color:var(--ink-3)}
 .creds{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:26px 34px}
 .creds .cg{display:flex;flex-direction:column;gap:3px;align-items:flex-start}
 .creds .cg .eyebrow{margin-bottom:5px}
@@ -505,6 +511,7 @@ try{var _t=localStorage.getItem('lj-theme');
     <div class="wm">Linked Jazz</div>
     <div class="cross serif" aria-hidden="true">×</div>
     <div class="sub serif">the centennial · 1926 – 2026</div>
+    <a class="about" href="https://semlab.io/blog/davis-coltrane-centennial.html" target="_blank" rel="noopener">About</a>
   </div>
 
   <div class="heroes">
@@ -597,6 +604,7 @@ try{var _t=localStorage.getItem('lj-theme');
   </div>
 
   <footer class="meth">
+    <div class="semlab">A <a href="https://semlab.io/" target="_blank" rel="noopener">Semantic Lab at Pratt</a> Project</div>
     <div class="creds">
       <div class="cg">
         <div class="eyebrow">Interviews</div>
